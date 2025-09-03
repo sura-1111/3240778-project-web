@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            transition: background 0.3s, color 0.3s;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .about {
+            padding: 20px;
+        }
+        .about img {
+            width: 120px;
+            border-radius: 50%;
+        }
+        .links a {
+            margin: 10px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #555;
+        }
+        /* Dark Mode */
+        .dark {
+            background: #222;
+            color: white;
+        }
+        .dark .links a {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Page</h1>
+    </header>
+
+    <section class="about">
+       
+        <h2>Sura & Aleen</h2>
+        <p>Hello! I'm a web development student learning HTML, CSS, and JavaScript.</p>
+        <div class="links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+        </div>
+        <button onclick="toggleTheme()">Switch Theme</button>
+    </section>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+<h4>Thank you dr.nazeeeh ghatasheh</h4>
+</body>
+</html>
